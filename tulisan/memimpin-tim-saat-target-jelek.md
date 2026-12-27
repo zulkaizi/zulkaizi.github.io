@@ -28,6 +28,8 @@ Biasanya kelihatan satu titik yang paling bocor. Beresin itu dulu. Benerin lima 
 
 Angka nggak bisa disuruh. Yang bisa diatur itu kegiatannya. Jadi buat seminggu ke depan, sepakati hal yang ada di tangan tim: berapa orang yang disapa lagi, jam berapa chat dijaga, siapa yang nemenin siapa.
 
+Cara nurunin angkanya ada di [membagi target tahunan jadi kegiatan mingguan](/target-tahunan-jadi-kegiatan-mingguan/).
+
 Kalau kegiatannya jalan dan hasilnya belum datang, kita tahu harus ngubah apa. Kalau cuma pegang angka, kita cuma bisa panik.
 
 ## 4. Ngobrol berdua, lima menit

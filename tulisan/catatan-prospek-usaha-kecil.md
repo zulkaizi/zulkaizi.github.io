@@ -41,3 +41,5 @@ Kalimat terakhir itu sering bikin orang justru lega dan jujur. Ada yang bilang n
 Ambil sepuluh orang terakhir yang nanya ke usaha lo. Coba jawab: siapa yang terakhir ngobrol sama mereka, dan apa langkah berikutnya?
 
 Kalau lebih dari tiga nggak ada jawabannya, lo nggak butuh iklan baru minggu ini. Lo butuh satu tabel dan sepuluh menit tiap pagi.
+
+Kalau tabelnya udah jalan dan mau dipegang orang lain, tulis langkahnya jadi [SOP satu halaman](/cara-membuat-sop-sederhana/).

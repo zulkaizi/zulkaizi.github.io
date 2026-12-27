@@ -1,3 +1,3 @@
 # zulkaizi.github.io
 
-Tulisan Fariz Zulkaizi. Tambah berkas di `tulisan/`, lalu `python3 bangun.py`.
+Tulis di `tulisan/`, lalu `./terbit.sh "pesan"` (gambar bagikan, bangun, periksa, push, IndexNow).

@@ -44,6 +44,6 @@ Bulan depan, satu lagi.
 
 ## Soal rasa bersalah
 
-Nikmatin hasil kerja itu boleh. Yang bikin capek itu kerja makin keras, tapi ngerasa nggak ke mana-mana. Begitu ada satu angka yang tumbuh tiap bulan, rasanya beda, walaupun angkanya kecil.
+Nikmatin hasil kerja itu boleh. Yang bikin capek itu kerja makin keras, tapi ngerasa nggak ke mana-mana. Begitu ada satu angka yang tumbuh tiap bulan, rasanya beda, walaupun angkanya kecil. Kalau bulan-bulan awal kerasa sia-sia, baca [kenapa hasil nabung nggak kelihatan di awal](/hasil-nabung-belum-kelihatan/).
 
 Jadi pertanyaannya bukan "gue boros nggak ya". Tapi: kenaikan gaji lo yang terakhir, sekarang ada di mana?

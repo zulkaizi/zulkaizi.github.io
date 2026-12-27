@@ -26,7 +26,7 @@ Di bulan ketiga, angkanya kelihatan kecil dan gampang banget dipakai. Di bulan k
 
 Pendaki yang jalan di kabut nggak ngikutin puncaknya, karena puncaknya nggak kelihatan. Mereka ngikutin patok di jalur.
 
-Buat uang, patoknya bisa sesederhana ini:
+Buat uang, patoknya bisa sesederhana ini. Kalau gajinya baru naik, tentuin dulu [pembagian kenaikannya](/gaji-naik-tabungan-segitu-aja/).
 
 1. **Satu angka.** Tentuin berapa yang masuk tiap bulan. Pilih yang tetap sanggup di bulan yang berat.
 2. **Satu tanggal.** Pindahin di hari gajian, otomatis kalau bisa.
