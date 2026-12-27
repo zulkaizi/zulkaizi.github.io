@@ -1,19 +1,19 @@
 judul: Cara membagi target tahunan jadi kegiatan mingguan
-ringkas: Target tahunan sering berhenti jadi angka di rapat. Ini cara menurunkannya jadi kegiatan mingguan yang jelas, dengan contoh hitungan dari akhir ke awal.
+ringkas: Target setahun sering cuma dibuka waktu rapat. Ini cara membaginya jadi kegiatan mingguan yang jelas, lengkap dengan contoh hitungan mundurnya.
 tanggal: 2026-12-27
 topik: Memimpin
 kartu_judul: Dari target tahunan ke kegiatan mingguan
 kartu: Setahun = 120 penjualan; Sebulan = 10 penjualan; Kunjungan = 50 orang; Per minggu = 31 obrolan
 ---
-Bikin target tahunan itu gampang. Yang susah itu menjawab pertanyaan kecil setelahnya: jadi hari Selasa besok, kita ngapain?
+Nentuin target setahun itu gampang. Yang sering bikin bingung itu besoknya: jadi hari Selasa ini kita harus ngapain?
 
-Kalau pertanyaan itu nggak ada jawabannya, targetnya bakal cuma dibuka dua kali. Waktu dibikin, dan waktu dievaluasi.
+Kalau nggak ada jawabannya, targetnya biasanya cuma dibuka waktu dibikin sama waktu evaluasi akhir tahun. Jadi menurut gue targetnya perlu dibagi sampai jadi kegiatan yang bisa dikerjain minggu ini.
 
 ## Hitung mundur dari hasil
 
-Caranya jalan dari belakang. Mulai dari hasil yang dimau, terus tanya: supaya ini kejadian, sebelumnya harus ada apa?
+Mulai dari hasil yang dimau, terus mundur satu-satu. Buat dapat segitu, sebelumnya harus ada berapa orang yang datang? Buat ada yang datang segitu, harus ngobrol sama berapa orang?
 
-Contoh, sebuah toko mau 120 penjualan dalam setahun. Angka di bawah ini cuma misal, pakai catatan lo sendiri:
+Contohnya sebuah toko mau 120 penjualan dalam setahun. Angka di bawah ini cuma misal, nanti pakai catatan lo sendiri:
 
 | Pertanyaan | Hitungan | Hasil |
 |---|---|---|
@@ -22,49 +22,49 @@ Contoh, sebuah toko mau 120 penjualan dalam setahun. Angka di bawah ini cuma mis
 | Dari 10 yang ngobrol, berapa yang datang? | 4 | Butuh 125 obrolan |
 | Per minggu? | 125 dibagi 4 | Sekitar 31 obrolan |
 
-Sekarang "120 penjualan" berubah jadi "31 obrolan baru minggu ini". Yang pertama bikin deg-degan. Yang kedua bisa dibagi ke orang dan ke hari.
+Jadi target 120 penjualan tadi artinya sekitar 31 obrolan baru tiap minggu. Kalau udah kayak gini, tinggal dibagi siapa ngobrol sama berapa orang tiap harinya.
+
+Coba masukin angka lo di sini:
 
 [[alat:target]]
 
-## Belum punya angkanya? Tebak, tapi tulis
+## Kalau belum punya angkanya
 
-Banyak yang berhenti di sini karena nggak pernah nyatat. Nggak apa-apa. Isi dengan perkiraan, kasih tanda "tebakan", terus catat yang sebenarnya selama empat minggu.
+Banyak yang berhenti di sini karena selama ini nggak pernah nyatat. Nggak apa-apa, isi aja dulu pakai perkiraan dan kasih tanda "tebakan". Setelah itu catat yang sebenarnya selama empat minggu.
 
-Setelah sebulan lo punya angka sendiri. Itu jauh lebih berguna daripada rata-rata industri dari internet.
+Setelah sebulan lo udah punya angka dari usaha lo sendiri, dan itu lebih kepakai daripada rata-rata yang nemu di internet.
 
 ## Pisahkan hasil dan kegiatan
 
-Dua-duanya perlu dilihat, tapi gunanya beda:
+Dua-duanya perlu dilihat, tapi kegunaannya beda:
 
-- **Hasil** ngasih tahu lo di mana. Contohnya jumlah penjualan. Datangnya telat, dan nggak bisa disuruh.
-- **Kegiatan** ngasih tahu lo harus ngapain. Contohnya jumlah orang yang disapa. Bisa diputusin pagi ini.
+- **Hasil**, misalnya jumlah penjualan. Dari sini lo tahu posisinya udah sampai mana, tapi baru kelihatan belakangan.
+- **Kegiatan**, misalnya jumlah orang yang dihubungi. Ini bisa langsung lo atur dari pagi ini.
 
-Tim yang cuma dikasih angka hasil bakal panik waktu angkanya turun. Tim yang pegang kegiatan tahu apa yang bisa dibenerin. Gue bahas lebih panjang di [cara memimpin tim waktu targetnya lagi jelek](/memimpin-tim-saat-target-jelek/).
+Kalau tim cuma dikasih angka penjualan, mereka bakal bingung waktu angkanya turun. Kalau kegiatannya juga dicatat, kelihatan bagian mana yang bisa diperbaiki. Ini gue bahas lebih panjang di [cara memimpin tim waktu targetnya lagi jelek](/memimpin-tim-saat-target-jelek/).
 
 ## Bikin papan mingguan yang muat di satu layar
 
-Lima kolom cukup:
+Isinya lima kolom:
 
-1. Kegiatan, maksimal tiga.
+1. Kegiatan, paling banyak tiga.
 2. Jumlah yang mau dicapai minggu ini.
-3. Siapa yang pegang. Satu nama, bukan "tim".
+3. Siapa yang pegang. Tulis nama satu orang, karena kalau ditulis "tim" biasanya nggak ada yang ngerasa pegang.
 4. Jumlah sampai hari ini.
 5. Yang menghalangi.
 
-Lihat bareng dua kali seminggu, lima belas menit. Hari Senin buat mutusin, hari Kamis buat ngecek masih sempat dibenerin atau nggak. Kalau dibahasnya baru Jumat sore, yang tersisa cuma penjelasan.
+Bahas bareng dua kali seminggu, sekitar lima belas menit. Hari Senin buat nentuin rencananya, hari Kamis buat ngecek mana yang masih bisa dikejar. Kalau baru dibahas Jumat sore, udah telat buat diperbaiki.
 
 ## Kapan targetnya boleh diubah
 
-Boleh, asal alasannya ditulis. Pegangannya begini:
+Boleh diubah, asal alasannya ditulis. Biasanya gue lihat dari sini:
 
-- Kegiatannya jalan, hasilnya nggak datang: ubah **cara**.
-- Kegiatannya nggak jalan karena orangnya kurang: ubah **jumlah orang atau jumlah targetnya**.
-- Kegiatannya nggak jalan padahal bisa: itu soal **prioritas**, dan perlu diobrolin.
+- Kalau kegiatannya jalan tapi hasilnya nggak ada, ubah **caranya**.
+- Kalau kegiatannya nggak jalan karena kurang orang, ubah **jumlah orang atau jumlah targetnya**.
+- Kalau sebenarnya bisa tapi nggak dikerjain, berarti soal **prioritas**, dan perlu diobrolin.
 
-Yang bikin berantakan itu ngubah angka diam-diam di bulan keempat, terus pura-pura dari awal memang segitu.
+Yang jangan itu ngubah angkanya diam-diam di tengah jalan. Nanti waktu evaluasi, nggak ada yang tahu lagi sebenarnya tercapai atau nggak.
 
 ## Coba malam ini
 
-Ambil satu target lo, target kerja atau target nabung sama aja. Hitung mundur sampai ketemu satu kegiatan yang bisa dikerjain besok sebelum makan siang.
-
-Kalau udah ketemu, itu bukan harapan lagi. Itu jadwal.
+Ambil satu target lo, boleh target kerja atau target nabung. Hitung mundur sampai ketemu satu kegiatan yang bisa lo kerjain besok sebelum makan siang, terus langsung masukin ke jadwal.

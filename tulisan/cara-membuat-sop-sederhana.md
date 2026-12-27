@@ -5,29 +5,29 @@ topik: Sistem bisnis
 kartu_judul: SOP satu halaman yang benar-benar dipakai tim
 kartu: Nama pekerjaan; Kapan dikerjakan; Langkahnya, maksimal 7; Tanda selesai; Kalau macet, tanya siapa
 ---
-SOP itu singkatan dari *standar operasional prosedur*: catatan langkah supaya satu pekerjaan dikerjakan dengan cara yang sama, siapa pun orangnya. Kedengarannya kayak urusan perusahaan besar. Padahal yang paling butuh justru tim kecil, karena satu orang nggak masuk aja semuanya bisa berhenti.
+SOP itu singkatan dari *standar operasional prosedur*. Gampangnya, catatan langkah-langkah supaya satu pekerjaan dikerjain dengan cara yang sama oleh siapa pun. Kesannya memang urusan perusahaan besar, tapi menurut gue tim kecil malah lebih butuh. Di tim kecil, satu orang nggak masuk aja kerjaannya bisa langsung berhenti.
 
-Yang bikin orang malas biasanya bayangan dokumen tiga puluh halaman. Nggak perlu. Satu halaman cukup buat mulai.
+Banyak orang malas bikin SOP karena yang kebayang dokumen tebal puluhan halaman. Padahal buat mulai, satu halaman udah cukup.
 
 ## Pekerjaan mana yang dibikin dulu
 
-Jangan semuanya. Pilih satu yang memenuhi minimal dua dari tiga hal ini:
+Nggak usah semuanya sekaligus. Pilih satu pekerjaan dulu, yang paling nggak kena dua dari tiga ciri ini:
 
-- Dikerjain tiap minggu, atau lebih sering.
-- Kalau salah, pelanggan langsung kerasa.
-- Sekarang cuma satu orang yang benar-benar tahu caranya.
+- Dikerjain tiap minggu atau lebih sering.
+- Kalau salah, pelanggan langsung kena dampaknya.
+- Sekarang yang tahu caranya cuma satu orang.
 
-Balas chat calon pembeli, tutup kas harian, atau kirim barang biasanya masuk. Bikin logo baru nggak.
+Contohnya balas chat calon pembeli, tutup kas harian, atau kirim barang. Kalau kerjaan yang jarang banget, kayak bikin logo baru, nggak perlu dibikin SOP dulu.
 
 ## Isi SOP satu halaman
 
-Cukup lima bagian:
+Isinya lima bagian aja:
 
-1. **Nama pekerjaan.** Pakai kalimat yang dipakai sehari-hari.
-2. **Kapan dikerjain.** Pemicunya apa. "Tiap ada chat masuk" lebih jelas daripada "secara berkala".
-3. **Langkahnya.** Maksimal tujuh, tiap langkah dimulai dari kata kerja.
-4. **Tanda selesai.** Hasil yang bisa dilihat orang lain, bukan perasaan.
-5. **Kalau macet.** Tanya siapa, dan batas waktunya.
+1. **Nama pekerjaan.** Pakai istilah yang biasa dipakai tim lo sehari-hari.
+2. **Kapan dikerjain.** Tulis kejadiannya, misalnya "tiap ada chat masuk". Kalau cuma ditulis "secara berkala", orang bakal bingung.
+3. **Langkahnya.** Usahain nggak lebih dari tujuh, dan mulai tiap langkah dengan kata kerja.
+4. **Tanda selesai.** Sesuatu yang bisa dicek orang lain, misalnya datanya udah masuk ke tabel.
+5. **Kalau macet.** Tulis harus tanya ke siapa dan paling lambat kapan.
 
 ## Contoh SOP: membalas chat calon pembeli
 
@@ -41,29 +41,27 @@ Cukup lima bagian:
 | Selesai kalau | Barisnya ada di tabel dan kolom tanggalnya terisi |
 | Kalau macet | Nggak tahu jawabannya: bilang "saya cek dulu", tanya penanggung jawab, balas di hari yang sama |
 
-Angkanya tinggal disesuaikan sama jam kerja lo. Tabel prospek yang disebut di langkah tiga ada contohnya di tulisan [cara mencatat dan follow up prospek](/catatan-prospek-usaha-kecil/).
+Angka-angkanya tinggal lo sesuaikan sama jam kerja sendiri. Buat tabel prospek di langkah tiga, contohnya ada di tulisan [cara mencatat dan follow up prospek](/catatan-prospek-usaha-kecil/).
 
 [[alat:sop]]
 
 ## Cara bikinnya dalam satu jam
 
-1. **Kerjain sambil direkam.** Minta orang yang paling jago ngerjain seperti biasa. Lo duduk di sebelahnya dan nulis apa yang dia lakuin, bukan apa yang dia bilang.
-2. **Buang yang nggak perlu.** Hampir selalu ada langkah yang masih dikerjain cuma karena dari dulu begitu.
-3. **Kasih ke orang yang belum pernah ngerjain.** Jangan dibantu. Tiap dia berhenti atau nanya, tandai barisnya.
-4. **Benerin baris yang ditandai.** Yang kurang jelas itu tulisannya, bukan orangnya.
+1. **Lihat orangnya kerja.** Minta orang yang paling biasa ngerjain buat kerja seperti biasa, terus lo duduk di sebelahnya dan catat apa yang dia lakuin. Kalau cuma ditanya, biasanya ada langkah yang lupa disebut.
+2. **Buang langkah yang udah nggak perlu.** Hampir selalu ada yang masih dikerjain cuma karena dari dulu begitu.
+3. **Kasih ke orang yang belum pernah ngerjain.** Biarin dia coba sendiri pakai catatan itu. Tiap kali dia berhenti atau nanya, tandai barisnya.
+4. **Perbaiki baris yang ditandai tadi.** Kalau dia bingung di situ, berarti tulisannya yang belum jelas.
 
-Langkah ketiga jangan dilewat. Orang lama udah terlalu hafal buat sadar ada yang kurang.
+Langkah ketiga ini sering dilewat, padahal penting. Orang lama udah terlalu hafal, jadi dia nggak sadar kalau ada yang kurang.
 
 ## Kenapa SOP sering nggak kepakai
 
-Alasannya jarang karena timnya bandel. Yang lebih sering:
+Dari yang sering kejadian, penyebabnya biasanya salah satu dari ini:
 
-- **Susah dicari.** Taruh di tempat kerjanya kejadian: disematkan di grup, atau ditempel di meja kasir.
-- **Nggak pernah diubah.** Kasih tanggal di pojok. Kalau tiga bulan nggak disentuh, baca ulang bareng.
-- **Dipakai buat nyalahin.** Begitu SOP jadi alat mencari siapa yang salah, orang bakal nutupin masalahnya. Pakai buat nyari langkah mana yang kurang.
+- **Susah dicari.** Simpan di tempat yang gampang kelihatan, misalnya disematkan di grup atau ditempel di meja kasir.
+- **Udah nggak cocok sama kondisi sekarang.** Kasih tanggal di pojoknya. Kalau udah tiga bulan nggak diubah, baca ulang bareng tim.
+- **Dipakai buat nyalahin orang.** Kalau tiap ada masalah SOP dipakai buat cari siapa yang salah, lama-lama orang milih diam. Lebih enak kalau dipakai buat cek langkah mana yang masih kurang.
 
-## Mulai dari satu
+## Mulai dari satu dulu
 
-Pilih satu pekerjaan yang bikin lo susah libur. Tulis satu halaman hari ini, kasih ke satu orang besok.
-
-Kalau dia bisa ngerjain tanpa nelepon lo, SOP lo jadi.
+Coba pilih satu pekerjaan yang bikin lo susah libur. Tulis satu halaman hari ini, terus besok kasih ke satu orang buat dicoba. Kalau dia bisa nyelesaiin tanpa nelepon lo, berarti SOP-nya udah bisa dipakai.

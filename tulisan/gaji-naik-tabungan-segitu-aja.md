@@ -5,17 +5,15 @@ topik: Uang
 kartu_judul: Gaji naik, tabungan tetap. Ini sebabnya
 kartu: Gaji = +2 juta; Pengeluaran = +2 juta; Tabungan = +0
 ---
-Gaji naik harusnya bikin tabungan ikut naik. Kenyataannya, banyak orang yang gajinya udah naik dua kali, tapi angka di tabungannya nggak jauh beda.
+Kalau gaji naik, harusnya tabungan ikut naik. Tapi banyak yang gajinya udah naik dua kali, terus pas dicek tabungannya nggak jauh beda.
 
-Bukan karena boros. Seringnya karena nggak ada yang ngatur ke mana kenaikannya pergi.
+Belum tentu karena boros. Seringnya karena waktu gajinya naik, nggak sempat dipikirin tambahannya mau dipakai buat apa, jadi habis sendiri.
 
-## Bayangin gaji itu air
+## Ke mana perginya kenaikan gaji
 
-Gaji masuk lewat satu pipa besar. Dari situ kebagi ke banyak keran: kos, makan, transport, langganan, cicilan. Yang tersisa baru jatuh ke toren tabungan.
+Waktu gaji naik, pengeluaran biasanya ikut naik pelan-pelan. Pindah ke kos yang lebih nyaman, makan di tempat yang agak mahal, ganti HP dan dicicil, nambah satu dua langganan. Kalau dilihat satu-satu, semuanya masuk akal. Cuma kalau dijumlahin, ternyata sama besarnya dengan kenaikan gajinya.
 
-Waktu gajinya naik, airnya makin deras. Tapi biasanya kerannya ikut nambah. Pindah ke kos yang lebih nyaman. Kopinya naik kelas. HP baru, dicicil. Satu-satu masuk akal. Digabung, air tambahannya habis sebelum sampai ke toren.
-
-Ini contoh hitungannya:
+Contoh hitungannya kayak gini:
 
 | | Dulu | Sekarang |
 |---|---|---|
@@ -23,29 +21,27 @@ Ini contoh hitungannya:
 | Pengeluaran | Rp4.700.000 | Rp6.700.000 |
 | Tabungan | Rp300.000 | Rp300.000 |
 
-Gajinya naik dua juta. Tabungannya nol tambahan.
+Gajinya naik dua juta, tapi yang ditabung tetap tiga ratus ribu.
 
-## Yang diubah pipanya, bukan orangnya
+## Pindahin uangnya di hari gajian
 
-Nasihat "lebih hemat dong" jarang bertahan lama, karena tiap hari kita harus menang lawan keinginan sendiri. Lebih gampang kalau uangnya udah pindah sebelum kelihatan.
+Niat "mulai bulan ini lebih hemat" biasanya susah bertahan, karena tiap hari ada aja yang bikin pengen belanja. Lebih gampang kalau uangnya udah dipindahin duluan sebelum sempat kepakai.
 
 Caranya:
 
-1. **Hitung kenaikannya, bukan gajinya.** Gaji naik dua juta, yang dibagi cuma dua juta itu.
-2. **Belah dua.** Separuh buat tabungan, separuh buat dinikmatin. Nggak harus persis setengah, yang penting ada jatahnya.
-3. **Pindahin di hari gajian.** Bikin transfer otomatis di tanggal yang sama. Kalau nunggu sisa akhir bulan, biasanya nggak ada sisanya.
-4. **Taruh di rekening yang nggak ada kartunya.** Jarak sedikit aja udah ngurangin godaan.
+1. **Hitung dulu kenaikannya berapa.** Kalau gaji naik dua juta, yang mau diatur cuma dua juta itu. Pengeluaran yang lama nggak usah diutak-atik.
+2. **Bagi dua.** Setengah buat ditabung, setengah boleh dinikmatin. Nggak harus persis setengah, yang penting dua-duanya kebagian.
+3. **Transfer di hari gajian.** Kalau bisa dibikin otomatis. Kalau nunggu sisa di akhir bulan, biasanya udah nggak ada.
+4. **Simpan di rekening terpisah yang nggak ada kartunya.** Karena agak repot ngambilnya, kita jadi mikir dulu.
 
-Dari contoh tadi, tabungannya jadi Rp1.300.000 sebulan. Hidupnya tetap naik satu juta.
+Dengan contoh tadi, tabungannya jadi Rp1.300.000 sebulan, dan lo masih punya tambahan satu juta buat dipakai.
 
 ## Kalau kenaikannya udah terlanjur habis
 
-Nggak usah dirombak semua. Pilih satu keran yang paling jarang lo nikmatin tapi tetap ngalir tiap bulan. Langganan yang nggak pernah dibuka, misalnya. Tutup satu, dan pindahin angkanya ke tabungan di tanggal gajian.
+Nggak perlu dirombak semuanya. Cari satu pengeluaran rutin yang sebenarnya jarang lo pakai, misalnya langganan yang nggak pernah dibuka. Berhentiin yang itu, terus uangnya dipindahin ke tabungan tiap gajian. Bulan depannya baru cari satu lagi.
 
-Bulan depan, satu lagi.
+## Nggak usah merasa bersalah
 
-## Soal rasa bersalah
+Menikmati hasil kerja sendiri itu wajar kok. Cuma memang capek kalau kerja makin berat tapi tabungannya nggak gerak. Makanya biar kecil, enaknya ada yang nambah tiap bulan. Kalau di bulan-bulan awal kerasa belum ada hasilnya, itu gue bahas di [kenapa hasil nabung nggak kelihatan di awal](/hasil-nabung-belum-kelihatan/).
 
-Nikmatin hasil kerja itu boleh. Yang bikin capek itu kerja makin keras, tapi ngerasa nggak ke mana-mana. Begitu ada satu angka yang tumbuh tiap bulan, rasanya beda, walaupun angkanya kecil. Kalau bulan-bulan awal kerasa sia-sia, baca [kenapa hasil nabung nggak kelihatan di awal](/hasil-nabung-belum-kelihatan/).
-
-Jadi pertanyaannya bukan "gue boros nggak ya". Tapi: kenaikan gaji lo yang terakhir, sekarang ada di mana?
+Buat mulai, coba ingat-ingat kenaikan gaji lo yang terakhir berapa, terus cek sekarang kepakai buat apa aja.

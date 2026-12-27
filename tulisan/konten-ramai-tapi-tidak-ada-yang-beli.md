@@ -1,54 +1,52 @@
 judul: Kenapa konten ramai tapi nggak ada yang beli?
-ringkas: Views tinggi tapi chat sepi biasanya bukan soal kontennya jelek. Ini cara mengecek konten lo mengerjakan tugas yang mana, dan apa yang perlu ditambah.
+ringkas: Penontonnya banyak tapi yang ngechat sedikit? Ini cara mengecek konten lo selama ini kurang di bagian mana, dan apa yang perlu ditambah.
 tanggal: 2026-12-27
 topik: Marketing
 kartu_judul: Konten ramai, tapi tidak ada yang membeli?
 kartu: Membuat orang tahu; Membuat orang percaya; Membuat orang bertindak
 ---
-Videonya tembus puluhan ribu tayangan. Komentarnya rame. Terus lo buka chat, dan isinya cuma satu orang nanya "ini di mana kak".
+Pernah nggak, video lo ditonton puluhan ribu orang, komentarnya ramai, tapi pas buka chat isinya cuma satu orang nanya "ini di mana kak"?
 
-Rasanya kayak ditipu algoritma. Padahal kontennya mungkin berhasil, cuma berhasil di tugas yang beda dari yang lo kira.
+Kesal sih, tapi belum tentu kontennya jelek. Bisa jadi konten itu memang cuma bikin orang tahu, dan belum ada konten lain yang bikin mereka yakin buat beli.
 
 ## Konten punya tiga tugas
 
-1. **Bikin orang tahu.** Orang yang nggak kenal jadi berhenti scroll. Isinya ringan, lucu, atau relate.
-2. **Bikin orang percaya.** Orang yang udah tahu jadi yakin lo ngerti. Isinya cara kerja, proses, jawaban dari keraguan.
-3. **Bikin orang bergerak.** Orang yang udah yakin tahu harus ngapain. Isinya harga, cara pesan, siapa yang cocok dan siapa yang nggak.
+1. **Bikin orang tahu.** Ini konten yang ringan atau lucu, supaya orang yang belum kenal mau berhenti scroll.
+2. **Bikin orang percaya.** Ini konten yang nunjukin cara kerja, proses, atau jawaban dari hal yang bikin orang ragu.
+3. **Bikin orang bertindak.** Ini konten soal harga, cara pesan, dan produknya cocok buat siapa.
 
-Yang rame hampir selalu tugas pertama. Wajar, karena penontonnya paling luas. Yang bikin orang ngechat biasanya tugas kedua dan ketiga, dan angkanya memang lebih kecil.
+Yang ramai hampir selalu yang pertama, karena semua orang bisa nonton. Yang bikin orang ngechat biasanya yang kedua dan ketiga, dan penontonnya memang lebih sedikit.
 
-Jadi video 800 tayangan yang bikin lima orang nanya harga bisa lebih berguna daripada video 80.000 tayangan yang bikin orang ketawa.
+Jadi jangan kaget kalau video 800 tayangan bisa bikin lima orang nanya harga, sementara video 80.000 tayangan nggak ada yang nanya sama sekali.
 
 ## Cek sepuluh posting terakhir
 
-Bikin tabel kecil:
+Coba bikin tabel kecil kayak gini:
 
 | Posting | Tugasnya | Tayangan | Yang ngechat |
 |---|---|---|---|
 | Contoh: video lucu soal kantor | Tahu | 40.000 | 0 |
 | Contoh: cara milih bahan | Percaya | 1.200 | 3 |
-| Contoh: daftar harga dan cara pesan | Bergerak | 600 | 5 |
+| Contoh: daftar harga dan cara pesan | Bertindak | 600 | 5 |
 
-Kolom terakhir butuh satu kebiasaan: tiap ada chat baru, tanya "tahu dari mana, kak?" dan catat. Tanpa itu lo cuma bisa nebak.
+Buat ngisi kolom terakhir, tiap ada chat baru tanyain aja "tahu dari mana, kak?" terus dicatat. Kalau nggak ditanya, lo cuma bisa nebak.
 
-Biasanya langsung kelihatan satu tugas yang kosong. Itu yang dibikin minggu depan.
+Setelah diisi, biasanya kelihatan ada satu jenis konten yang jarang lo bikin. Minggu depan bikin yang itu.
 
 ## Tiga penyebab yang paling sering
 
-**Yang nonton bukan calon pembeli.** Konten umum narik orang umum. Coba sebut orangnya di kalimat pertama: "buat yang baru buka warung", bukan "tips bisnis".
+**Yang nonton memang nggak butuh produknya.** Kalau kontennya terlalu umum, yang datang juga orang umum. Coba sebut langsung buat siapa di kalimat pertama, misalnya "buat yang baru buka warung".
 
-**Langkah berikutnya nggak jelas.** Orang nggak bakal nyari sendiri. Satu konten, satu ajakan: chat, simpan, atau baca. Kalau tiga-tiganya disebut, nggak ada yang dikerjain.
+**Orangnya nggak tahu harus ngapain.** Kasih satu ajakan aja di tiap konten, misalnya chat, simpan, atau baca. Kalau disebut semuanya, orang malah nggak ngelakuin apa-apa.
 
-**Bocornya setelah chat.** Kadang orangnya udah datang, tapi balasannya telat atau nggak dilanjutin. Sebelum nyalahin konten, beresin [catatan prospek](/catatan-prospek-usaha-kecil/) dulu.
+**Chatnya telat dibalas.** Kadang orangnya udah nanya, tapi dibalas besoknya atau nggak dilanjutin. Jadi sebelum ngubah kontennya, rapiin dulu [catatan prospek](/catatan-prospek-usaha-kecil/) lo.
 
 ## Pembagian buat mulai
 
-Kalau seminggu lo bikin lima konten, coba: dua buat dikenal, dua buat dipercaya, satu buat bergerak. Ini titik awal, bukan rumus. Jalanin empat minggu, lihat tabelnya, terus geser.
+Kalau seminggu lo bikin lima konten, coba dibagi dua buat bikin orang tahu, dua buat bikin orang percaya, dan satu buat jualan. Ini cuma patokan awal. Jalanin empat minggu, lihat tabelnya, terus sesuaikan sama yang paling banyak ngasih chat.
 
-Dan jangan hapus konten yang sepi terlalu cepat. Konten yang ngejawab keraguan orang sering dibuka pelan-pelan, sama orang yang memang lagi mau mutusin.
+Konten yang sepi juga jangan buru-buru dihapus. Konten yang ngejawab pertanyaan orang sering dibuka belakangan, waktu orangnya udah mau mutusin.
 
-## Pertanyaan sebelum bikin konten berikutnya
+## Sebelum bikin konten berikutnya
 
-Bukan "ini bakal viral nggak?"
-
-Tapi: setelah nonton ini, siapa yang jadi satu langkah lebih dekat, dan langkahnya apa?
+Coba tentuin dulu konten ini buat siapa, dan setelah nonton lo mau dia ngapain. Kalau dua itu udah jelas, bikin kontennya jauh lebih gampang.

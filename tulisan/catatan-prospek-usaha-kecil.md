@@ -1,47 +1,47 @@
 judul: Cara mencatat dan follow up prospek buat usaha kecil
-ringkas: Banyak usaha kecil kehilangan pembeli bukan karena kurang iklan, tapi karena lupa menyapa lagi. Ini sistem follow up sederhana yang cukup pakai satu tabel.
+ringkas: Banyak calon pembeli hilang karena lupa dihubungi lagi. Ini cara mencatat dan follow up prospek yang cukup pakai satu tabel.
 tanggal: 2026-12-27
 topik: Sistem bisnis
 kartu_judul: Follow up prospek cukup dengan satu tabel
 kartu: Nama; Yang ditanyakan; Terakhir mengobrol; Langkah berikutnya; Tanggalnya
 ---
-Waktu penjualan sepi, yang pertama kepikiran biasanya nambah iklan atau bikin diskon. Padahal sering kali pembelinya udah ada. Mereka pernah nanya, terus nggak ada yang nyapa lagi.
+Waktu penjualan lagi sepi, yang pertama kepikiran biasanya nambah iklan atau bikin diskon. Padahal sering kali calon pembelinya udah ada. Mereka pernah nanya, dijawab sekali, terus nggak ada yang nyapa lagi.
 
-Masalahnya bukan malas. Catatannya nggak ada, jadi semua cuma ngandelin ingatan.
+Ini gampang banget kejadian kalau semuanya cuma diingat-ingat di kepala. Sehari dua hari masih ingat, seminggu kemudian udah ketimpa chat lain.
 
 ## Cukup lima kolom
 
-Nggak perlu aplikasi mahal buat mulai. Buka spreadsheet atau buku tulis, bikin lima kolom:
+Buat mulai nggak perlu aplikasi mahal. Buka spreadsheet atau buku tulis, terus bikin lima kolom ini:
 
 | Nama | Nanya apa | Terakhir ngobrol | Langkah berikutnya | Tanggalnya |
 |---|---|---|---|---|
 | Contoh: Bu Rina | Ukuran dan harga | Senin | Kirim foto bahan | Rabu |
 
-Kolom yang paling penting dua terakhir. Tanpa langkah dan tanggal, tabelnya cuma jadi daftar kenangan.
+Dua kolom terakhir jangan sampai kosong, karena dari situ lo tahu siapa yang harus dihubungi hari ini dan mau ngomongin apa.
 
 ## Aturan mainnya
 
-1. **Tiap orang yang nanya langsung dicatat.** Jangan nunggu dia kelihatan serius. Orang serius sering nanyanya pendek.
-2. **Nggak boleh ada baris tanpa tanggal.** Kalau belum tahu kapan, isi tiga hari lagi.
-3. **Buka tabelnya tiap pagi, urutkan dari tanggal.** Yang jatuh hari ini dikerjain dulu sebelum yang lain.
-4. **Kalau dia bilang nggak jadi, tulis alasannya.** Setelah sebulan, kolom ini yang paling banyak ngajarin.
+1. **Catat semua orang yang nanya.** Nggak usah nunggu dia kelihatan serius, soalnya orang yang serius pun kadang nanyanya pendek.
+2. **Tiap baris harus ada tanggalnya.** Kalau belum tahu kapan mau dihubungi lagi, isi aja tiga hari dari sekarang.
+3. **Buka tabelnya tiap pagi dan urutkan dari tanggal.** Yang jadwalnya hari ini dihubungi dulu sebelum ngerjain yang lain.
+4. **Kalau dia nggak jadi beli, tulis alasannya.** Setelah sebulan, dari situ kelihatan alasan mana yang paling sering muncul.
 
 ## Follow up yang nggak bikin risih
 
-Yang bikin risih itu bukan disapanya. Tapi disapa tanpa alasan: "Gimana kak, jadi?"
+Kebanyakan orang sebenarnya nggak masalah dihubungi lagi. Yang bikin malas itu kalau isinya cuma "gimana kak, jadi?" berkali-kali.
 
-Coba bawa sesuatu tiap nyapa:
+Jadi tiap mau nyapa, usahain ada yang dibawa. Misalnya:
 
-- Jawaban dari yang dia tanyain kemarin.
-- Informasi baru yang memang kepakai buat dia.
-- Izin buat berhenti: "Kalau belum pas waktunya nggak apa-apa kak, saya kabari lagi bulan depan boleh?"
+- Jawaban dari pertanyaan dia yang kemarin.
+- Info baru yang memang ada hubungannya sama kebutuhan dia.
+- Nanya baik-baik apakah masih mau dikabari: "Kalau belum pas waktunya nggak apa-apa kak, saya kabari lagi bulan depan boleh?"
 
-Kalimat terakhir itu sering bikin orang justru lega dan jujur. Ada yang bilang nggak jadi, dan itu bagus, karena waktu lo nggak kepakai buat nebak.
+Pertanyaan yang terakhir itu bikin orang lebih enak buat jujur. Kalau ternyata dia bilang nggak jadi, ya nggak apa-apa, lo jadi bisa fokus ke yang lain.
 
-## Tes sederhana
+## Coba cek sepuluh orang terakhir
 
-Ambil sepuluh orang terakhir yang nanya ke usaha lo. Coba jawab: siapa yang terakhir ngobrol sama mereka, dan apa langkah berikutnya?
+Ambil sepuluh orang terakhir yang nanya ke usaha lo. Buat tiap orang, coba jawab siapa yang terakhir ngobrol sama dia dan langkah berikutnya apa.
 
-Kalau lebih dari tiga nggak ada jawabannya, lo nggak butuh iklan baru minggu ini. Lo butuh satu tabel dan sepuluh menit tiap pagi.
+Kalau ada lebih dari tiga orang yang lo nggak tahu jawabannya, menurut gue nambah iklannya ditunda dulu. Rapiin catatannya, luangin sepuluh menit tiap pagi buat buka tabel itu, baru lihat lagi hasilnya.
 
-Kalau tabelnya udah jalan dan mau dipegang orang lain, tulis langkahnya jadi [SOP satu halaman](/cara-membuat-sop-sederhana/).
+Kalau udah jalan dan mau diserahin ke orang lain, tulis langkahnya jadi [SOP satu halaman](/cara-membuat-sop-sederhana/).
