@@ -5,7 +5,7 @@ from urllib.parse import quote
 from alat import ALAT
 from gambar import kepala as isi_kartu
 SITUS = 'https://zulkaizi.github.io'; NAMA = 'Fariz Zulkaizi'
-AKUN = [('LinkedIn', 'https://www.linkedin.com/in/zulkaizi/'), ('Threads', 'https://www.threads.com/@zulkaizi'), ('YouTube', 'https://www.youtube.com/@zulkaizi'), ('Facebook', 'https://www.facebook.com/122095864755605010')]
+AKUN = [('LinkedIn', 'https://www.linkedin.com/in/zulkaizi/'), ('Threads', 'https://www.threads.com/@zulkaizi'), ('YouTube', 'https://www.youtube.com/@zulkaizi'), ('Facebook', 'https://www.facebook.com/profile.php?id=61598150305369')]
 KENAL = 'Fariz Zulkaizi, Kepala Cabang Jawa Timur di PT Propertindo Jaya Bersama. Menulis soal sistem bisnis, marketing, memimpin tim, dan mengatur uang.'
 import subprocess, sys; subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / 'gambar.py')], check=True)  # gambar bagikan untuk tulisan yang belum punya
 D = pathlib.Path(__file__).parent; O = D / 'docs'
