@@ -2,6 +2,8 @@ judul: Cara membagi target tahunan jadi kegiatan mingguan
 ringkas: Target tahunan sering berhenti jadi angka di rapat. Ini cara menurunkannya jadi kegiatan mingguan yang jelas, dengan contoh hitungan dari akhir ke awal.
 tanggal: 2026-12-27
 topik: Memimpin
+kartu_judul: Dari target tahunan ke kegiatan mingguan
+kartu: Setahun = 120 penjualan; Sebulan = 10 penjualan; Kunjungan = 50 orang; Per minggu = 31 obrolan
 ---
 Bikin target tahunan itu gampang. Yang susah itu menjawab pertanyaan kecil setelahnya: jadi hari Selasa besok, kita ngapain?
 

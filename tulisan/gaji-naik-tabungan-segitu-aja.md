@@ -2,6 +2,8 @@ judul: Gaji naik tapi tabungan segitu-gitu aja? Ini sebabnya
 ringkas: Gaji naik tapi tabungan nggak nambah biasanya karena kenaikannya kebagi ke pengeluaran baru. Ini cara mengatur pembagiannya sebelum uangnya kepakai.
 tanggal: 2026-12-27
 topik: Uang
+kartu_judul: Gaji naik, tabungan tetap. Ini sebabnya
+kartu: Gaji = +2 juta; Pengeluaran = +2 juta; Tabungan = +0
 ---
 Gaji naik harusnya bikin tabungan ikut naik. Kenyataannya, banyak orang yang gajinya udah naik dua kali, tapi angka di tabungannya nggak jauh beda.
 

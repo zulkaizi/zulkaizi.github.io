@@ -2,6 +2,8 @@ judul: Cara membuat SOP sederhana satu halaman, lengkap dengan contoh
 ringkas: SOP nggak harus tebal. Ini cara membuat SOP satu halaman untuk tim kecil, contoh yang bisa langsung ditiru, dan cara mengetesnya ke orang baru.
 tanggal: 2026-12-27
 topik: Sistem bisnis
+kartu_judul: SOP satu halaman yang benar-benar dipakai tim
+kartu: Nama pekerjaan; Kapan dikerjakan; Langkahnya, maksimal 7; Tanda selesai; Kalau macet, tanya siapa
 ---
 SOP itu singkatan dari *standar operasional prosedur*: catatan langkah supaya satu pekerjaan dikerjakan dengan cara yang sama, siapa pun orangnya. Kedengarannya kayak urusan perusahaan besar. Padahal yang paling butuh justru tim kecil, karena satu orang nggak masuk aja semuanya bisa berhenti.
 

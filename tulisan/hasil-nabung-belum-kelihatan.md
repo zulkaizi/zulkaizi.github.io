@@ -2,6 +2,8 @@ judul: Kenapa hasil nabung nggak kelihatan di awal, dan cara tetap jalan
 ringkas: Beberapa bulan pertama nabung, belajar, atau bangun usaha sering kerasa sia-sia. Ini sebabnya, dan cara bikin patokan supaya nggak puter balik.
 tanggal: 2026-12-27
 topik: Uang
+kartu_judul: Kenapa hasil menabung belum terlihat di awal
+kartu: 1 bulan = 500 ribu; 3 bulan = 1,5 juta; 12 bulan = 6 juta; 36 bulan = 18 juta
 ---
 Ada masa di mana lo udah nyisihin uang tiap bulan, tapi angkanya kelihatan segitu-gitu aja. Belajar tiap malam, tapi belum kerasa bisa. Jualan tiap hari, tapi belum rame.
 

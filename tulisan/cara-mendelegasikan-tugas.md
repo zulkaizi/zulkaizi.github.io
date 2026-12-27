@@ -2,6 +2,8 @@ judul: Cara mendelegasikan tugas tanpa harus mengerjakan ulang
 ringkas: Delegasi sering gagal karena yang diserahkan cuma tugasnya, bukan batas dan wewenangnya. Ini lima hal yang perlu disebut di awal supaya hasilnya nggak bolak-balik.
 tanggal: 2026-12-27
 topik: Memimpin
+kartu_judul: Mendelegasikan tugas tanpa mengerjakan ulang
+kartu: Contoh hasil akhirnya; Alasan dikerjakan; Yang tidak boleh berubah; Yang bebas diatur; Kapan dicek di tengah
 ---
 "Mending gue kerjain sendiri, lebih cepat."
 

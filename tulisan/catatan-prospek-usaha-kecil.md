@@ -2,6 +2,8 @@ judul: Cara mencatat dan follow up prospek buat usaha kecil
 ringkas: Banyak usaha kecil kehilangan pembeli bukan karena kurang iklan, tapi karena lupa menyapa lagi. Ini sistem follow up sederhana yang cukup pakai satu tabel.
 tanggal: 2026-12-27
 topik: Sistem bisnis
+kartu_judul: Follow up prospek cukup dengan satu tabel
+kartu: Nama; Yang ditanyakan; Terakhir mengobrol; Langkah berikutnya; Tanggalnya
 ---
 Waktu penjualan sepi, yang pertama kepikiran biasanya nambah iklan atau bikin diskon. Padahal sering kali pembelinya udah ada. Mereka pernah nanya, terus nggak ada yang nyapa lagi.
 

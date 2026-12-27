@@ -2,6 +2,8 @@ judul: Kenapa konten ramai tapi nggak ada yang beli?
 ringkas: Views tinggi tapi chat sepi biasanya bukan soal kontennya jelek. Ini cara mengecek konten lo mengerjakan tugas yang mana, dan apa yang perlu ditambah.
 tanggal: 2026-12-27
 topik: Marketing
+kartu_judul: Konten ramai, tapi tidak ada yang membeli?
+kartu: Membuat orang tahu; Membuat orang percaya; Membuat orang bertindak
 ---
 Videonya tembus puluhan ribu tayangan. Komentarnya rame. Terus lo buka chat, dan isinya cuma satu orang nanya "ini di mana kak".
 

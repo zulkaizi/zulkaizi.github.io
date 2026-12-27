@@ -2,6 +2,8 @@ judul: Cara memimpin tim waktu targetnya lagi jelek
 ringkas: Waktu angka turun, reaksi pemimpin biasanya menentukan apakah tim makin rapi atau makin takut. Ini urutan yang bisa dipakai di minggu yang berat.
 tanggal: 2026-12-27
 topik: Memimpin
+kartu_judul: Memimpin tim saat target sedang turun
+kartu: Sebut angka apa adanya; Cari titik macetnya; Ubah target jadi kegiatan; Mengobrol berdua; Tutup dengan satu hasil
 ---
 Waktu angka bagus, hampir semua orang kelihatan jago memimpin. Yang benar-benar kelihatan itu waktu angkanya jelek, dan semua orang nunggu reaksi lo.
 

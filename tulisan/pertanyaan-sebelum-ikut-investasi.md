@@ -2,6 +2,8 @@ judul: 7 pertanyaan sebelum ikut tawaran investasi atau kripto
 ringkas: Sebelum transfer ke tawaran investasi atau grup kripto, jawab tujuh pertanyaan ini dulu. Kalau satu aja mentok, tunda.
 tanggal: 2026-12-27
 topik: Uang
+kartu_judul: 7 pertanyaan sebelum ikut tawaran investasi
+kartu: Uangnya dari mana?; Hasilnya dipastikan?; Siapa yang mengawasi?; Kalau turun separuh?; Bisa keluar kapan?; Kenapa harus hari ini?; Apa yang bikin ini salah?
 ---
 Tawaran investasi yang bermasalah jarang datang dari orang asing yang mencurigakan. Lebih sering datang dari teman, saudara, atau grup yang kelihatannya rame dan ramah. Kadang yang nawarin pun nggak tahu dia lagi dibohongi.
 
