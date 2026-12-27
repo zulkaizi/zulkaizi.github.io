@@ -4,6 +4,7 @@ import html, json, pathlib, re, datetime
 SITUS = 'https://zulkaizi.github.io'; NAMA = 'Fariz Zulkaizi'
 AKUN = [('LinkedIn', 'https://www.linkedin.com/in/zulkaizi/'), ('Threads', 'https://www.threads.com/@zulkaizi'), ('YouTube', 'https://www.youtube.com/@zulkaizi'), ('Facebook', 'https://www.facebook.com/122095864755605010')]
 KENAL = 'Fariz Zulkaizi membangun sistem bisnis dan marketing, memimpin cabang properti, dan menulis soal uang, disiplin, dan kerja.'
+import subprocess, sys; subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / 'gambar.py')], check=True)  # gambar bagikan untuk tulisan yang belum punya
 D = pathlib.Path(__file__).parent; O = D / 'docs'
 BULAN = 'Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember'.split()
 def tgl(s): d = datetime.date.fromisoformat(s); return f'{d.day} {BULAN[d.month - 1]} {d.year}'

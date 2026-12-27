@@ -2,7 +2,7 @@
 # Bangun, periksa, terbitkan, lalu beri tahu mesin pencari. Pakai: ./terbit.sh "pesan commit"
 # IndexNow memberi tahu Bing, Yandex, dan lainnya. Google tidak ikut IndexNow: ia membaca sitemap.xml dari Search Console.
 set -euo pipefail; cd "$(dirname "$0")"; S=https://zulkaizi.github.io
-python3 gambar.py; python3 bangun.py; python3 periksa.py
+python3 bangun.py; python3 periksa.py
 git add -A; git diff --cached --quiet && { echo "Tidak ada yang berubah."; exit 0; }
 UBAH=$(git diff --cached --name-only | grep '^docs/.*index\.html$' | sed "s|^docs/|$S/|; s|index\.html$||" || true)
 git commit -q -m "${1:-feat: tulisan baru}"; git push -q; SHA=$(git rev-parse HEAD)
