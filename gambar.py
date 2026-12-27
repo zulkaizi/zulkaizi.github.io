@@ -4,7 +4,6 @@ Pakai: python3 gambar.py [slug ...] atau --semua   (tanpa apa-apa = yang belum a
 Kepala tulisan: `kartu_judul:` judul pendek, `kartu:` 3-7 isi dipisah "; " ("kiri = kanan" untuk angka).
 Tanpa `kartu:` dipakai subjudul tulisan. Gaya: Plus Jakarta Sans, biru #1562D8 dan #00398C, latar putih. JANGAN pasang logo atau nama Nedaya."""
 import html, pathlib, re, sys
-from playwright.sync_api import sync_playwright
 D = pathlib.Path(__file__).parent; G = D / 'docs' / 'gambar'; e = html.escape
 PANEL = {'Memimpin': ('#00398c', '#fff', '#9cc3ff'), 'Uang': ('#eaf4fe', '#00398c', '#1562d8')}; BIRU = ('#1562d8', '#fff', '#cfe2ff')
 UTAMA = {'judul': 'Fariz Zulkaizi', 'topik': '', 'sub': 'Membangun sistem bisnis, marketing, dan tim.', 'kartu': 'Sistem bisnis; Marketing; Memimpin; Uang'}
@@ -33,6 +32,7 @@ def utama():
     arg = sys.argv[1:]; semua = {p.stem: p for p in (D / 'tulisan').glob('*.md') if p.stem != 'tentang'}
     pilih = [*semua, 'bagikan'] if arg == ['--semua'] else arg or [s for s in semua if not (G / f'{s}.jpg').exists()]
     if not pilih: return
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(channel='chrome'); g = b.new_page(viewport={'width': 1200, 'height': 630}); a = D / '.kartu.html'
         for s in pilih:

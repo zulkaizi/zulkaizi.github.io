@@ -43,6 +43,8 @@ Cukup lima bagian:
 
 Angkanya tinggal disesuaikan sama jam kerja lo. Tabel prospek yang disebut di langkah tiga ada contohnya di tulisan [cara mencatat dan follow up prospek](/catatan-prospek-usaha-kecil/).
 
+[[alat:sop]]
+
 ## Cara bikinnya dalam satu jam
 
 1. **Kerjain sambil direkam.** Minta orang yang paling jago ngerjain seperti biasa. Lo duduk di sebelahnya dan nulis apa yang dia lakuin, bukan apa yang dia bilang.

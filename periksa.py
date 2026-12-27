@@ -5,7 +5,7 @@ D = pathlib.Path(__file__).parent / 'docs'; salah = []; catatan = []
 for p in sorted(D.rglob('*.html')):
     if p.name.startswith('google'): continue
     s = p.read_text(); n = str(p.relative_to(D))
-    for u in set(re.findall(r'(?:href|src)="(/[^"#]*)', s)):
+    for u in set(re.findall(r'(?:href|src)="(/[^"#?]*)', s)):
         t = D / u.strip('/'); t = t / 'index.html' if u.endswith('/') else t
         if not t.exists(): salah.append(f'{n}: tautan mati {u}')
     try: g = json.loads(re.search(r'ld\+json">(.+?)</script>', s, re.S)[1])['@graph']

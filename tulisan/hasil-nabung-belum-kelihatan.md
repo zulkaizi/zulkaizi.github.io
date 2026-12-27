@@ -24,6 +24,8 @@ Hasil kerja pelan-pelan juga begitu. Contohnya nabung Rp500.000 sebulan:
 
 Di bulan ketiga, angkanya kelihatan kecil dan gampang banget dipakai. Di bulan ketiga puluh enam, angkanya udah bisa jadi pegangan. Yang dilakuin tiap bulan persis sama.
 
+[[alat:nabung]]
+
 ## Jangan ngandelin semangat, pasang patok
 
 Pendaki yang jalan di kabut nggak ngikutin puncaknya, karena puncaknya nggak kelihatan. Mereka ngikutin patok di jalur.

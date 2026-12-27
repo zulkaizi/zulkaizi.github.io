@@ -24,6 +24,8 @@ Contoh, sebuah toko mau 120 penjualan dalam setahun. Angka di bawah ini cuma mis
 
 Sekarang "120 penjualan" berubah jadi "31 obrolan baru minggu ini". Yang pertama bikin deg-degan. Yang kedua bisa dibagi ke orang dan ke hari.
 
+[[alat:target]]
+
 ## Belum punya angkanya? Tebak, tapi tulis
 
 Banyak yang berhenti di sini karena nggak pernah nyatat. Nggak apa-apa. Isi dengan perkiraan, kasih tanda "tebakan", terus catat yang sebenarnya selama empat minggu.

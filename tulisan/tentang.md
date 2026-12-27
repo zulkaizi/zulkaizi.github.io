@@ -1,5 +1,6 @@
 judul: Tentang Fariz Zulkaizi
 ringkas: Fariz Zulkaizi membangun sistem bisnis dan marketing, memimpin cabang properti, dan menulis soal uang, disiplin, dan kerja.
+kartu: Sistem mengalahkan semangat; Uang itu soal jujur; Memimpin itu menemani; Mulai dari nol itu biasa; Berani bilang belum tahu
 ---
 Halo, gue Fariz. Lengkapnya **Fariz Zulkaizi**, umur 27. Di internet gue pakai nama **zulkaizi**.
 
