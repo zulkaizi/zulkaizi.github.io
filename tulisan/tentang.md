@@ -1,0 +1,22 @@
+judul: Tentang Fariz Zulkaizi
+ringkas: Fariz Zulkaizi membangun sistem bisnis dan marketing, memimpin cabang properti, dan menulis soal uang, disiplin, dan kerja.
+---
+Halo, gue Fariz. Lengkapnya **Fariz Zulkaizi**, umur 27. Di internet gue pakai nama **zulkaizi**.
+
+Sehari-hari gue memimpin satu cabang properti. Kerjaan itu sering dikira cuma soal target. Padahal sebagian besar waktunya habis buat hal yang nggak kelihatan: merapikan alur prospek, menyusun sistem marketing, bikin aturan main bareng agency, dan menemani tim waktu angkanya lagi jelek.
+
+Di luar itu gue membangun web edukasi kripto. Isinya catatan keputusan, termasuk yang dilewati, lengkap sama alasannya. Bukan ajakan beli.
+
+## Yang gue percaya
+
+- **Sistem ngalahin semangat.** Semangat datang dan pergi. Yang rapi tetap jalan waktu kita lagi capek.
+- **Uang itu soal jujur.** Nabung pelan, tahu risikonya, dan nggak percaya jalan pintas.
+- **Memimpin itu menemani.** Target penting, tapi yang mengejarnya tetap manusia.
+- **Mulai dari nol itu biasa.** Yang bikin beda itu siapa yang masih jalan setelah serunya habis.
+- **Berani bilang belum tahu.** Lebih enak dicek orang daripada dipercaya karena kedengaran yakin.
+
+## Kenapa ada halaman ini
+
+Karena banyak hal baik di dunia kerja cuma berhenti di obrolan warung kopi. Di sini gue tulis pelan-pelan: soal sistem usaha kecil, marketing yang nggak maksa, uang di umur dua puluhan, dan memimpin orang.
+
+Kalau ada yang kepakai buat lo, itu udah cukup.
