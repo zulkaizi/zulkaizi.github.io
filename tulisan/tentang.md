@@ -5,7 +5,7 @@ Halo, gue Fariz. Lengkapnya **Fariz Zulkaizi**, umur 27. Di internet gue pakai n
 
 Sehari-hari gue kerja sebagai Kepala Cabang Jawa Timur di PT Propertindo Jaya Bersama, pengembang perumahan. Kerjaan itu sering dikira cuma soal target. Padahal sebagian besar waktunya habis buat hal yang nggak kelihatan: merapikan alur prospek, menyusun sistem marketing, bikin aturan main bareng agency, dan menemani tim waktu angkanya lagi jelek.
 
-Sebelum ini gue mulai dari desain dan video, terus marketing di yayasan, klinik, agensi sendiri, sampai properti. Riwayat lengkapnya ada di [LinkedIn gue](https://www.linkedin.com/in/fariz-zulkaizi-16235819b/).
+Sebelum ini gue mulai dari desain dan video, terus marketing di yayasan, klinik, agensi sendiri, sampai properti. Riwayat lengkapnya ada di [LinkedIn gue](https://www.linkedin.com/in/zulkaizi/).
 
 Di luar itu gue membangun web edukasi kripto. Isinya catatan keputusan, termasuk yang dilewati, lengkap sama alasannya. Bukan ajakan beli.
 

@@ -2,7 +2,7 @@
 """Bangun situs dari tulisan/*.md ke docs/. Pakai: python3 bangun.py   (alamat situs diganti di SITUS)"""
 import html, json, pathlib, re, datetime
 SITUS = 'https://zulkaizi.github.io'; NAMA = 'Fariz Zulkaizi'
-AKUN = [('LinkedIn', 'https://www.linkedin.com/in/fariz-zulkaizi-16235819b/'), ('Threads', 'https://www.threads.com/@zulkaizi'), ('YouTube', 'https://www.youtube.com/@zulkaizi'), ('Facebook', 'https://www.facebook.com/122095864755605010')]
+AKUN = [('LinkedIn', 'https://www.linkedin.com/in/zulkaizi/'), ('Threads', 'https://www.threads.com/@zulkaizi'), ('YouTube', 'https://www.youtube.com/@zulkaizi'), ('Facebook', 'https://www.facebook.com/122095864755605010')]
 KENAL = 'Fariz Zulkaizi membangun sistem bisnis dan marketing, memimpin cabang properti, dan menulis soal uang, disiplin, dan kerja.'
 D = pathlib.Path(__file__).parent; O = D / 'docs'
 BULAN = 'Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember'.split()
