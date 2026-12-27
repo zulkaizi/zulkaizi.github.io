@@ -11,7 +11,7 @@ for _ in $(seq 40); do [ "$(gh api repos/zulkaizi/zulkaizi.github.io/pages/build
 GAGAL=0; for u in $UBAH; do c=$(curl -s -o /dev/null -w '%{http_code}' "$u?v=$SHA"); [ "$c" = 200 ] || { echo "BELUM TERBUKA $c $u"; GAGAL=1; }; done
 [ $GAGAL = 0 ] || exit 1; echo "Tayang: $(echo "$UBAH" | grep -c .) halaman"
 K=$(basename "$(ls docs/*.txt | grep -E '/[0-9a-f]{32}\.txt$')" .txt)
-python3 - "$K" $UBAH <<'P' | curl -s -o /dev/null -w 'IndexNow: %{http_code} (200/202 = diterima)\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary @- https://api.indexnow.org/indexnow
+python3 - "$K" $UBAH <<'P' | curl -s -o /dev/null -w 'IndexNow: %{http_code} (200/202 = diterima)\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary @- https://www.bing.com/indexnow
 import json, sys
 h = 'zulkaizi.github.io'; print(json.dumps({'host': h, 'key': sys.argv[1], 'keyLocation': f'https://{h}/{sys.argv[1]}.txt', 'urlList': sys.argv[2:]}))
 P
