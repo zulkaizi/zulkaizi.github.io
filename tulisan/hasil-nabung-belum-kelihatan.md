@@ -1,6 +1,7 @@
 judul: Kenapa hasil nabung nggak kelihatan di awal, dan cara tetap jalan
 ringkas: Beberapa bulan pertama nabung sering kerasa belum ada hasilnya. Ini sebabnya, dan aturan sederhana supaya lo nggak berhenti di tengah jalan.
 tanggal: 2026-12-27
+diubah: 2026-12-28
 topik: Uang
 kartu_judul: Kenapa hasil menabung belum terlihat di awal
 kartu: 1 bulan = 500 ribu; 3 bulan = 1,5 juta; 12 bulan = 6 juta; 36 bulan = 18 juta
@@ -28,7 +29,7 @@ Kalau mau lihat hitungan punya lo sendiri, coba isi di sini:
 
 ## Bikin aturan yang gampang diikuti
 
-Kalau cuma ngandelin niat, bulan yang lagi berat pasti kelewat. Jadi lebih aman pakai aturan sederhana. Kalau gaji lo baru naik, tentuin dulu [pembagian kenaikannya](/gaji-naik-tabungan-segitu-aja/), baru lanjut ke sini:
+Kalau cuma ngandelin niat, bulan yang lagi berat pasti kelewat. Jadi lebih aman pakai aturan sederhana. Kalau belum punya simpanan buat kejadian mendadak, mulai dari [dana darurat](/berapa-dana-darurat-yang-ideal/) dulu. Kalau gaji lo baru naik, tentuin dulu [pembagian kenaikannya](/gaji-naik-tabungan-segitu-aja/), baru lanjut ke sini:
 
 1. **Tentuin jumlahnya.** Pilih angka yang masih sanggup lo bayar di bulan yang lagi banyak pengeluaran.
 2. **Tentuin tanggalnya.** Paling enak di hari gajian, dan otomatis kalau bisa.
