@@ -1,6 +1,7 @@
 judul: Cara membagi target tahunan jadi kegiatan mingguan
 ringkas: Target setahun sering cuma dibuka waktu rapat. Ini cara membaginya jadi kegiatan mingguan yang jelas, lengkap dengan contoh hitungan mundurnya.
 tanggal: 2026-12-27
+diubah: 2026-12-31
 topik: Memimpin
 kartu_judul: Dari target tahunan ke kegiatan mingguan
 kartu: Setahun = 120 penjualan; Sebulan = 10 penjualan; Kunjungan = 50 orang; Per minggu = 31 obrolan
@@ -67,4 +68,4 @@ Yang jangan itu ngubah angkanya diam-diam di tengah jalan. Nanti waktu evaluasi,
 
 ## Coba malam ini
 
-Ambil satu target lo, boleh target kerja atau target nabung. Hitung mundur sampai ketemu satu kegiatan yang bisa lo kerjain besok sebelum makan siang, terus langsung masukin ke jadwal.
+Ambil satu target lo, boleh target kerja atau target nabung. Hitung mundur sampai ketemu satu kegiatan yang bisa lo kerjain besok sebelum makan siang, terus langsung masukin ke jadwal. Kalau targetnya berupa kebiasaan baru, misalnya olahraga atau baca buku, gue nulis caranya di [kenapa resolusi tahun baru sering gagal](/kenapa-resolusi-tahun-baru-gagal/).
